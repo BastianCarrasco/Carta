@@ -1,0 +1,74 @@
+{
+  "title": "FLANGES SOMETIDOS A PRESION",
+  "columns": [
+    { "label": "D.N.", "isHeader": true, "rowspan": 2 },
+    { "label": "MILIMETROS", "isHeader": true },
+    { "label": "PULGADAS", "isHeader": true }
+  ],
+  "data": [
+    {
+      "milimetros": 25,
+      "pulgadas": 1
+    },
+    {
+      "milimetros": 40,
+      "pulgadas": 1.5
+    },
+    {
+      "milimetros": 50,
+      "pulgadas": 2
+    },
+    {
+      "milimetros": 75,
+      "pulgadas": 3
+    },
+    {
+      "milimetros": 100,
+      "pulgadas": 4
+    },
+    {
+      "milimetros": 150,
+      "pulgadas": 6
+    },
+    {
+      "milimetros": 200,
+      "pulgadas": 8
+    },
+    {
+      "milimetros": 250,
+      "pulgadas": 10
+    },
+    {
+      "milimetros": 300,
+      "pulgadas": 12
+    },
+    {
+      "milimetros": 350,
+      "pulgadas": 14
+    },
+    {
+      "milimetros": 400,
+      "pulgadas": 16
+    },
+    {
+      "milimetros": 450,
+      "pulgadas": 18
+    },
+    {
+      "milimetros": 500,
+      "pulgadas": 20
+    },
+    {
+      "milimetros": 600,
+      "pulgadas": 24
+    },
+    {
+      "milimetros": 750,
+      "pulgadas": 30
+    },
+    {
+      "milimetros": 900,
+      "pulgadas": 36
+    }
+  ]
+}
